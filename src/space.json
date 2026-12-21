@@ -1,0 +1,8 @@
+{
+  "description": "英语AI语音朗读跟读、水平测试分级练习。",
+  "entry": "client/dist/index.html",
+  "name": "英语语音学习测评",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "english-voice-test"
+}

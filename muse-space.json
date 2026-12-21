@@ -1,0 +1,24 @@
+{
+  "spec": "1",
+  "name": "英语语音学习测评",
+  "version": "1.0.0",
+  "category": "学习",
+  "tags": [
+    "英语学习",
+    "水平测试",
+    "跟读评分"
+  ],
+  "summary": "15题测英语水平，跟读评分分级练口语听力",
+  "requiredApps": [],
+  "cover": "screenshots/01.png",
+  "author": {
+    "name": "leia05530-cpu",
+    "inviteCode": "",
+    "links": {
+      "x": "",
+      "xiaohongshu": "",
+      "bilibili": "",
+      "douyin": ""
+    }
+  }
+}
